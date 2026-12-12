@@ -201,6 +201,7 @@ Run AI models locally for complete privacy. See our [Self-Hosted AI Guide](https
 - 🌐 **[AI Privacy Tools Hub](https://ai-privacy-tools.vercel.app)** — Comprehensive reviews, guides, and comparisons
 - 📖 **[Privacy Guides](https://privacyguides.org)** — Community-driven privacy recommendations
 - 🔍 **[EFF Surveillance Self-Defense](https://ssd.eff.org)** — Digital security education
+- 🪙 **[XMRList](https://xmrlist.com)** — Directory of businesses that accept Monero, with KYC and Tor details for each
 
 ---
 

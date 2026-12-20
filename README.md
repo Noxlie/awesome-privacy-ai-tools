@@ -36,6 +36,7 @@ AI assistants and tools that prioritize user privacy and data protection. For de
 
 | Tool | Description | Links |
 |------|-------------|-------|
+| **[SealedIn](https://sealedin.ai/)** | Privacy-focused AI router with no registration, uncensored models and abliterated routes; prepaid inference and free MCP model, pricing and documentation discovery. | [Privacy architecture](https://sealedin.ai/trust) |
 | **[Proton Lumo](https://lumo.proton.me)** | Privacy-first AI assistant by Proton with end-to-end encryption | [Review](https://ai-privacy-tools.vercel.app/privacy-ai/proton-lumo) |
 | **[Venice AI](https://venice.ai)** | Uncensored, private AI chat with no data logging | [Review](https://ai-privacy-tools.vercel.app/privacy-ai/venice-ai) |
 | **[DuckDuckGo AI Chat](https://duckduckgo.com/chat)** | Anonymous AI chat from the privacy-focused search engine | [Review](https://ai-privacy-tools.vercel.app/privacy-ai/duckduckgo-ai) |

@@ -43,6 +43,7 @@ AI assistants and tools that prioritize user privacy and data protection. For de
 | **[Private LLM](https://privatellm.app)** | Local AI assistant that runs entirely on your device | [Review](https://ai-privacy-tools.vercel.app/privacy-ai/private-llm) |
 | **[Khoj](https://khoj.dev)** | Open-source personal AI that runs locally with your data | [Review](https://ai-privacy-tools.vercel.app/privacy-ai/khoj) |
 | **[Jan](https://jan.ai)** | Offline-capable AI assistant that runs models locally | [Review](https://ai-privacy-tools.vercel.app/privacy-ai/jan) |
+| **[VeltChat](https://veltchat.com)** | Uncensored AI chat and API with free guest access; crypto payments, no identity verification | [Website](https://veltchat.com) |
 
 *Learn more:* [Best Privacy AI Tools 2026](https://ai-privacy-tools.vercel.app/privacy-ai)
 

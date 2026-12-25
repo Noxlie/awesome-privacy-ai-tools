@@ -59,6 +59,7 @@ Trade cryptocurrencies without identity verification. See our [Best No-KYC Excha
 | **[GhostSwap](https://ghostswap.io)** | Privacy-focused swap | 100+ | [Review](https://ai-privacy-tools.vercel.app/crypto-exchanges/no-kyc/ghostswap) |
 | **[Exch.cx](https://exch.cx)** | Instant exchange | BTC, XMR, ETH | [Review](https://ai-privacy-tools.vercel.app/crypto-exchanges/no-kyc/exch-cx) |
 | **[TroCador](https://trocador.app)** | Aggregator | Multiple | [Review](https://ai-privacy-tools.vercel.app/crypto-exchanges/no-kyc/trocador) |
+| **[Silent.Exchange](https://silent.exchange/?s=l-privacyaitools)** | No-account swap (no KYC asked in Silent Trades mode) | 1,100+ | [Tor](http://silentxwxzkwpftbscmuwy5yuxbfvgzb2nlpzgc26rd4sdmimtujblid.onion) |
 | **[Bisq](https://bisq.network)** | Decentralized P2P | BTC | [Review](https://ai-privacy-tools.vercel.app/crypto-exchanges/no-kyc/bisq) |
 | **[RoboSats](https://robosats.com)** | Lightning Network P2P | BTC | [Review](https://ai-privacy-tools.vercel.app/crypto-exchanges/no-kyc/robosats) |
 | **[Hodl Hodl](https://hodlhodl.com)** | P2P lending & trading | BTC | [Review](https://ai-privacy-tools.vercel.app/crypto-exchanges/no-kyc/hodlhodl) |

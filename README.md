@@ -56,7 +56,7 @@ Trade cryptocurrencies without identity verification. See our [Best No-KYC Excha
 |----------|------|-----------------|-------|
 | **[ChangeNOW](https://changenow.io)** | Instant swap | 900+ | [Review](https://ai-privacy-tools.vercel.app/crypto-exchanges/no-kyc/changenow) |
 | **[SimpleSwap](https://simpleswap.io)** | Instant swap | 600+ | [Review](https://ai-privacy-tools.vercel.app/crypto-exchanges/no-kyc/simpleswap) |
-| **[SwapKing](https://swapking.io)** | Instant swap | 1000+ | [Website](https://swapking.io) |
+| **[SwapKing](https://swapking.io)** | Instant swap | 300+ | [Website](https://swapking.io) |
 | **[GhostSwap](https://ghostswap.io)** | Privacy-focused swap | 100+ | [Review](https://ai-privacy-tools.vercel.app/crypto-exchanges/no-kyc/ghostswap) |
 | **[Exch.cx](https://exch.cx)** | Instant exchange | BTC, XMR, ETH | [Review](https://ai-privacy-tools.vercel.app/crypto-exchanges/no-kyc/exch-cx) |
 | **[TroCador](https://trocador.app)** | Aggregator | Multiple | [Review](https://ai-privacy-tools.vercel.app/crypto-exchanges/no-kyc/trocador) |
